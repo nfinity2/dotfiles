@@ -1,0 +1,51 @@
+{
+    "logo": {
+        "type": "file",
+        "source": "~/.config/fastfetch/logo.txt",
+        "color": {
+            "1": "38;2;225;228;236",
+            "2": "38;2;255;255;255",
+            "3": "38;2;232;234;240",
+            "4": "38;2;208;212;222",
+            "5": "38;2;184;190;203",
+            "6": "38;2;160;167;183"
+        },
+        "padding": {
+            "right": 3
+        }
+    },
+    "modules": [
+        {
+            "type": "title",
+            "format": "armin@root",
+            "outputColor": "38;2;255;255;255"
+        },
+        "separator",
+        "os",
+        "uptime",
+        "terminal",
+        "cpu",
+        {
+            "type": "gpu",
+            "key": "GPU",
+            "hideType": "integrated"
+        },
+        {
+            "type": "memory",
+            "key": "RAM"
+        },
+        {
+            "type": "disk",
+            "key": "Disk",
+            "folders": "/"
+        }
+    ],
+    "display": {
+        "color": {
+            "keys": "38;2;255;255;255",
+            "title": "38;2;255;255;255",
+            "output": "38;2;255;255;255",
+            "separator": "38;2;255;255;255"
+        }
+    }
+}

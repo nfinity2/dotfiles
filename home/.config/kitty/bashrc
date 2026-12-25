@@ -1,0 +1,7 @@
+# Used by kitty only (see kitty.conf). Loads the normal bashrc first.
+[[ -f ~/.bashrc ]] && . ~/.bashrc
+
+# Label only: this is still the normal user, not root.
+PS1='\[\e[97m\]armin@root 🗡️ \w \[\e[0m\]'
+
+command -v fastfetch >/dev/null && fastfetch

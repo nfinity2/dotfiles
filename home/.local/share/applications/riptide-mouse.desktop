@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Riptide (hiir)
+Comment=Tidal player in its own kitty window
+Exec=kitty --class riptide --config /home/USER/.config/kitty/kitty.conf --config /home/USER/.config/kitty/riptide.conf riptide
+Icon=multimedia-audio-player
+Categories=AudioVideo;Audio;
+Terminal=false
